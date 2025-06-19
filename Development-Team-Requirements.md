@@ -159,10 +159,10 @@ Effort Required: 50-70 hours
 Timeline Estimate: 12-16 weeks with proper team coordination
 
 Budget Considerations:
-* Senior developers: 0-120/hour
-* Mid-level developers: 0-80/hour
-* Specialists/consultants: 00-150/hour
-* Total estimated cost: 5,000-75,000
+* Senior developers: $80-120/hour
+* Mid-level developers: $60-80/hour
+* Specialists/consultants: $100-150/hour
+* Total estimated cost: $45,000-75,000
 
 # Critical Success Factors
 ## Team Expertise Requirements:
